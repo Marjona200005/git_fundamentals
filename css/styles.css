@@ -1,0 +1,65 @@
+/* RGB (red, green,blue)*/
+/* RGBA (A shaffoflik) shaffofligi bo'lgan ranglarni beramiz */
+/* HEX(16lik sanoq sistemasi)  tip tiniq ranglarimizni beramiz*/
+/* HSL-hue, saturation, lightness */
+body{
+  /* 123456789abcdef (0 shu rangdan umuman yo'q degani, f shu rangdan eng ko'p)*/
+  /*background-color: #rrggbb;*/
+  background-color: #db9191;
+  color: #fff;
+  /* #ff0000=#f00 */
+}
+li a{
+  font-size: 40px;
+  font-weight: bold;
+  font-style: italic;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+p{
+  /* oddiy matnlarda 1.5 line-height berish kerak, sarlavhalarda 1.1 1.2 */
+  line-height: 1.5;
+  /* letter-spacing: 1px;
+  word-spacing: 10px; */
+
+  /* Xat boshidan joy tashlash */
+  text-indent: 30px;
+}
+
+/* pastdagi 3 ta class bitta tegga tegishli */
+.white-color{
+  color: white;
+}
+.dark-bg{
+  background-color: rgb(19, 17, 17);
+}
+/* w400+h300 == width: 400px; height: 300px;*/
+.text-center{
+  text-align: center;
+  width: 30%;
+  height: 300px;
+  /* widthni %larda berish mumkin, heightni esa yo'q */
+}
+.test-img{
+  width: 500px;
+  height: 500px;
+}
+/* linklarga width, height berib bo'lmaydi ishlamaydi */
+.demo-img{
+  width: 500px;
+  height: 600px;
+  /*agar object-fitni contain desak kichkinaroq lekin chiroyli shaklga keltirib beradi, agar cover desak bergan width heightimizga moslab lekin cho'zilib kelmaydigan chiroyli qilib beradi  */
+  object-fit: cover;
+  object-position: bottom;
+}
+ul{
+  /* listdagi dumaloqchalarni olib tashydi */
+  list-style: none;
+}
+ul li{
+  list-style-type: none;
+}
+ul a{
+  /* linklarni tagidagi chiziqchalarni olib tashlaydi */
+  text-decoration: none;
+}
