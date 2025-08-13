@@ -2,12 +2,20 @@
 /* RGBA (A shaffoflik) shaffofligi bo'lgan ranglarni beramiz */
 /* HEX(16lik sanoq sistemasi)  tip tiniq ranglarimizni beramiz*/
 /* HSL-hue, saturation, lightness */
+
 body{
   /* 123456789abcdef (0 shu rangdan umuman yo'q degani, f shu rangdan eng ko'p)*/
   /*background-color: #rrggbb;*/
   background-color: #db9191;
-  color: #fff;
+  color: #222;
   /* #ff0000=#f00 */
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.5;
+
 }
 li a{
   font-size: 40px;
@@ -62,4 +70,37 @@ ul li{
 ul a{
   /* linklarni tagidagi chiziqchalarni olib tashlaydi */
   text-decoration: none;
+}
+p{
+  line-height: 1.5;
+  font-size: 24px;
+  /* serif- bosma nashr, chiroyli */
+  /* sans-serif- tekis, raqamli texnologiyalarga mos */
+  /* cursive-qo'lyozma */
+  /* monospace-har bir harfning eni bir xil */
+}
+h3{
+  /* https://www.cssfontstack.com/ */
+  /* font-family: "Segoe UI", sans-serif; */
+}
+.parent{
+  background-color: lightblue;
+  font-weight: bold;
+  justify-content: start;
+  align-items:normal;
+  display: flex;
+}
+.child-gold{
+  background-color: gold;
+}
+.child-green{
+  background-color: lightgreen;
+}
+.child-orange{
+  background-color: orange;
+}
+.child{
+  width: 300px;
+  text-align: center;
+  font-size: 24px;
 }
