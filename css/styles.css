@@ -2,7 +2,15 @@
 /* RGBA (A shaffoflik) shaffofligi bo'lgan ranglarni beramiz */
 /* HEX(16lik sanoq sistemasi)  tip tiniq ranglarimizni beramiz*/
 /* HSL-hue, saturation, lightness */
+*:focus{
+  outline-color: rgb(220, 223, 39);
+  /* outline-offset ramkani yopishi qolmasligiga kerak */
+  outline-offset: 3px;
+  /* outline xususiyatlari tab qilib ishlaydiganlar uchun qulay  */
+  outline-style: dotted;
+  outline-width: 3px;
 
+}
 body{
   /* 123456789abcdef (0 shu rangdan umuman yo'q degani, f shu rangdan eng ko'p)*/
   /*background-color: #rrggbb;*/
@@ -61,7 +69,7 @@ p{
   object-position: bottom;
 }
 ul{
-  /* listdagi dumaloqchalarni olib tashydi */
+  /* listdagi dumaloqchalarni olib tashlaydi */
   list-style: none;
 }
 ul li{
@@ -99,8 +107,63 @@ h3{
 .child-orange{
   background-color: orange;
 }
+/* child classi orqali 3 ta narsaga umumiy stillar berish mumkin */
 .child{
   width: 300px;
   text-align: center;
   font-size: 24px;
+}
+.text-hover button{
+  width: 200px;
+  height: 60px;
+  background-color:green;
+  color: white;
+  border:none;
+  border-radius: 20px;
+}
+/* hover, active, focus, visited hodisalari */
+.text-hover button:hover{
+  background-color:transparent;
+  border: 3px solid green;
+  color: black;
+}
+.text-hover a:focus{
+  /* tab tugmasi bilan boshqarilganda */
+  border-style: dashed;
+}
+.text-hover button:active{
+  /* active degani bosilganida */
+  background-color: #fff;
+}
+.text-hover a{
+  list-style: none;
+  color: blue;
+  font-size: 18px;
+}
+.text-hover a:visited{
+  color: #4d4848a8;
+  /* biror linkka tashrif buyurilganidan keyin qaralsa o'zgarish */
+}
+.box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  background-color: skyblue;
+  width: 300px;
+  height: 300px;
+  /* transition:background-color 0.4s ease,font-size 0.4s ease, color 0.4s ease;== transition: all 0.4s ease;*/
+  /* 2-usul yozishga oson lekin sayt ishlashini sekinlashtiradi. 1-si zo'r */
+  transition:background-color 0.4s ease,font-size 0.4s ease, color 0.4s ease;
+  /* transition:(hodisa nima narsaga berilayapti),(nechi sekund),(qaysi holatda) */
+}
+
+.box:hover{
+  background-color: rgb(15, 129, 15);
+  font-size: 40px;
+  color: white;
+}
+/* opacity xususiyati */
+.opacity{
+  opacity: 0.5;
 }
