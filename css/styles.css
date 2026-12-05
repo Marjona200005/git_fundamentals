@@ -2,7 +2,9 @@
 /* RGBA (A shaffoflik) shaffofligi bo'lgan ranglarni beramiz */
 /* HEX(16lik sanoq sistemasi)  tip tiniq ranglarimizni beramiz*/
 /* HSL-hue, saturation, lightness */
-
+html{
+  height: 100%;
+}
 /* IMPORTANT */
 *{
   box-sizing: border-box;
@@ -19,18 +21,20 @@
 /* container styles always the same! */
 .container{
   width: 100%;
-  max-width: 900px;
+  max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
 }
 body{
+  height: 100%;
   /* 123456789abcdef (0 shu rangdan umuman yo'q degani, f shu rangdan eng ko'p)*/
   /*background-color: #rrggbb;*/
+  display: flex;
+  flex-direction: column;
   background-color: #db9191;
   color: #222;
   /* #ff0000=#f00 */
   font-family: "Roboto Condensed", sans-serif;
-  font-optical-sizing: auto;
   font-weight: 200;
   font-style: normal;
   font-size: 16px;
@@ -101,9 +105,14 @@ p{
   /* cursive-qo'lyozma */
   /* monospace-har bir harfning eni bir xil */
 }
-h3{
-  /* https://www.cssfontstack.com/ */
-  /* font-family: "Segoe UI", sans-serif; */
+/* https://www.cssfontstack.com/ */
+/* font-family: "Segoe UI", sans-serif; */
+
+
+.contan{
+  width: 200px;
+  height: 300px;
+  border: 2px;
 }
 .parent{
   background-color: lightblue;
@@ -129,16 +138,14 @@ h3{
   width: 300px;
   text-align: center;
   font-size: 24px;
+  border: solid 1px black;
 }
 .text-hover button{
   width: 200px;
   height: 60px;
   background-color:green;
   color: white;
-  border:none;
-  border-radius: 20px;
-}
-/* hover, active, focus, visited hodisalari */
+  /* hover, active, focus, visited hodisalari */
 .text-hover button:hover{
   background-color:transparent;
   border: 3px solid green;
@@ -223,4 +230,111 @@ h3{
   flex-wrap: wrap;
   background-color: green;
   width: 600px;
+}
+.parenti {
+  width: 400px;
+  border: 5px solid #000;
+  padding: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 50px;
+}
+.childi {
+  border: 1px solid #000;
+  margin: 20px;
+}
+/* .childi:not(:last-child){
+  margin-bottom: 20px;
+} */
+.childi-1{
+  margin: -20px;
+}
+.childi:last-child{
+  margin-top: -20px;
+}
+.containerr{
+  width: 100%;
+  max-width: 1100px;
+  padding-right: 50px;
+  padding-left: 50px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img{
+  max-width: 100%;
+  height: auto;
+}
+/* GALLERY */
+.gallery_image{
+  width: 300px;
+  height: 300px;
+  display: block;
+  object-fit: cover;
+}
+.gallery{
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  margin-left: -50px;
+  margin-bottom: -50px;
+}
+/* .gallery-item{
+  margin-right: 40px;
+  margin-bottom: 50px;
+}
+.gallery-item:nth-child(3n){
+  margin-right: 0;
+} */
+.gallery-item{
+  margin-left: 50px;
+  margin-bottom: 50px;
+}
+.button{
+  padding:8px 12px;
+  text-decoration: none;
+  border-radius:5px;
+  display: inline-block;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.2;
+}
+.button-primary{
+  background-color: dodgerblue;
+  color: white;
+}
+.button-secondary{
+  background-color: grey;
+  color: white;
+}
+.button-success{
+  background-color: rgb(68, 206, 68);
+  color: white;
+}
+.button-danger{
+  background-color: tomato;
+  color: white;
+}
+.button-warning{
+  background-color: orange;
+  color: 222;
+}
+.parents{
+  display: flex;
+  flex-direction:row;
+}
+.childs{
+  border:2px solid #222;
+  padding: 15px;
+  background-color: orange;
+  flex-grow: 1;
+  /* ota divdagi bosh joylarni to'ldirib cho'zilib oladi*/
+}
+/* flex-shrink:0; (siqilmaydi umuman),  flex-shrink:1; (siqiadi joy yetmay qolsa raqam qanchalik siqilishini bildiradi) */
+.site-footer{
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+}
+.main-content{
+  flex-grow: 1;
 }
