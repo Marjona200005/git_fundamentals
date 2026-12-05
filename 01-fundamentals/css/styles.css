@@ -1,0 +1,14 @@
+.test{
+  background-color:aqua;
+  border: 3px solid #222;
+  padding: 20px;
+  /* blockda bunda hammasini yangi qatordan yozadi */
+  /* display: block; */
+  /*inlineda bunda hammasini ustma ust bo'lib bitta qatorga turib oladi */
+  /* display: inline; */
+  /* inline-block ligida esa ustma ust chiqib ketmaydi o'ziga kerak joynigina oladi*/
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  /* inline elemetlar strong, span, a lar width va heightni tushunmaydi! faqatgina hammasini inline-block qilib olsa to'liq tushunadi! */
+}
